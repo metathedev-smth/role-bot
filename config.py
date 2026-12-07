@@ -29,27 +29,25 @@ ROLE_MENUS = [
     {
         "id": "colors",
         "channel_id": 123456789012345678,
-        "title": "Pick your color",
-        "description": "Choose one color role from the dropdown below.",
+        "title": "Pick a faction.",
+        "description": "Choose one faction from the dropdown below.",
         "placeholder": "Select a color...",
         "multi": False,
         "options": [
-            {"label": "Red", "role_id": 111111111111111111, "description": "A bold red name", "emoji": "🔴"},
-            {"label": "Blue", "role_id": 222222222222222222, "description": "A calm blue name", "emoji": "🔵"},
-            {"label": "Green", "role_id": 333333333333333333, "description": "A fresh green name", "emoji": "🟢"},
+            {"label": "Ghost Hunter", "role_id": 1579334390281019482},
+            {"label": "Spirit Finder", "role_id": 1579334477304438897}
         ],
     },
     {
         "id": "pings",
-        "channel_id": 123456789012345678,
+        "channel_id": 1579339711787311114,
         "title": "Notification roles",
         "description": "Pick any pings you want to receive. Deselect to remove.",
         "placeholder": "Select your pings...",
         "multi": True,
         "options": [
-            {"label": "Announcements", "role_id": 444444444444444444, "emoji": "📣"},
-            {"label": "Events", "role_id": 555555555555555555, "emoji": "🎉"},
-            {"label": "Giveaways", "role_id": 666666666666666666, "emoji": "🎁"},
+            {"label": "Announcements", "role_id": 1579350278728319056, "emoji": "📣"},
+            {"label": "Dev Logs", "role_id": 1579350338396360784, "emoji": "🎉"}
         ],
     },
 ]
